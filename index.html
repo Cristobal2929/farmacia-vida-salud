@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farmacia Vida Salud – Tu salud, nuestra prioridad</title>
+
+  <!-- Google Fonts: display + text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-primary: #2E7D32;   /* verde profundo */
+      --color-bg: #F5F9F5;
+      --color-text: #212121;
+      --color-accent: #A5D6A7;
+      --font-display: 'Playfair Display', serif;
+      --font-body: 'Open Sans', sans-serif;
+      --radius: 8px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+    a { color: var(--color-primary); text-decoration: none; }
+    a:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+
+    header {
+      background: var(--color-primary);
+      color: white;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1rem;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+      gap: 1.5rem;
+    }
+    .hero img {
+      max-width: 200px;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+    }
+    .hero h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      margin: 0;
+      text-align: center;
+    }
+    .hero p {
+      max-width: 600px;
+      text-align: center;
+      margin: 0;
+    }
+
+    .services {
+      display: grid;
+      gap: 1.5rem;
+      padding: 2rem 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    @media (min-width: 600px) {
+      .services { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 900px) {
+      .services { grid-template-columns: repeat(3, 1fr); }
+    }
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      transition: transform .2s ease;
+    }
+    .card:focus-visible { outline: 3px solid var(--color-primary); }
+    .card:hover { transform: translateY(-4px); }
+    .card h3 {
+      font-family: var(--font-display);
+      margin-top: 0;
+      color: var(--color-primary);
+    }
+
+    footer {
+      background: var(--color-primary);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* Prefer reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .card:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Farmacia Vida Salud</h1>
+  <p>Tu bienestar, nuestra misión</p>
+</header>
+
+<section class="hero">
+  <!-- Icono distintivo: mortero y pistilo estilizado -->
+  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTM2IDM2aDE2djE2aC0xNnYtMTZ6bTQwIDBIMjZ2MTZIMzZ2LTI2eiIgZmlsbD0iI0ZGRiIvPjwvc3ZnPg==" alt="Mortero y pistilo">
+  <h2>Salud al alcance de tu mano</h2>
+  <p>En Farmacia Vida Salud encontrarás medicamentos, productos de cuidado personal y asesoría farmacéutica con la confianza que solo una farmacia de barrio puede ofrecer.</p>
+</section>
+
+<section class="services" aria-label="Servicios">
+  <div class="card" tabindex="0">
+    <h3>Dispensación de medicamentos</h3>
+    <p>Recibe tus recetas con rapidez y la garantía de un profesional que verifica cada detalle.</p>
+  </div>
+  <div class="card" tabindex="0">
+    <h3>Productos de autocuidado</h3>
+    <p>Desde vitaminas hasta cosméticos, seleccionamos lo mejor para tu rutina diaria.</p>
+  </div>
+  <div class="card" tabindex="0">
+    <h3>Asesoría farmacéutica</h3>
+    <p>¿Dudas sobre interacciones o efectos? Nuestro equipo está listo para orientarte.</p>
+  </div>
+  <div class="card" tabindex="0">
+    <h3>Entrega a domicilio</h3>
+    <p>Recibe tus productos sin salir de casa, con seguimiento en tiempo real.</p>
+  </div>
+  <div class="card" tabindex="0">
+    <h3>Programas de salud</h3>
+    <p>Participa en campañas de vacunación y control de presión arterial.</p>
+  </div>
+  <div class="card" tabindex="0">
+    <h3>Farmacia online</h3>
+    <p>Compra en nuestra tienda virtual y elige el método de envío que prefieras.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Farmacia Vida Salud – Todos los derechos reservados.
+</footer>
+
+<script>
+  // Pequeña mejora de accesibilidad: foco visible en tarjetas al hacer click/tap
+  document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('click', () => card.focus());
+  });
+</script>
+</body>
+</html>
